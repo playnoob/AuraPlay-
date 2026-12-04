@@ -1,0 +1,5 @@
+{
+  "name": "AuraPlay",
+  "description": "An audio-only music streaming web app for Spotify playlists and YouTube songs without video. Features direct YouTube search, a saved library, and a persistent audio player.",
+  "requestFramePermissions": ["autoplay", "encrypted-media"]
+}

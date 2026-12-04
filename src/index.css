@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-spotify-green: #1DB954;
+  --color-spotify-black: #121212;
+  --color-spotify-dark: #191414;
+  --color-spotify-gray: #282828;
+  --color-spotify-light-gray: #B3B3B3;
+}
+
+@layer base {
+  body {
+    @apply bg-spotify-black text-white font-sans antialiased overflow-hidden;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-white/10 rounded-full hover:bg-white/20;
+  }
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10;
+}
+
+.spotx-card {
+  @apply bg-spotify-gray/40 hover:bg-spotify-gray/60 transition-colors duration-200 rounded-xl p-4 cursor-pointer;
+}
